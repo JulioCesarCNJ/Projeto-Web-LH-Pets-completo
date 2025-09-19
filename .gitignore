@@ -1,0 +1,23 @@
+# Ignore pastas de build e temporários do .NET
+bin/
+obj/
+
+# VS Code
+.vscode/
+
+# Arquivos de usuário do Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Outros arquivos temporários
+*.cache
+*.tmp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
